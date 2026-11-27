@@ -1,3 +1,15 @@
+> **⚠ 本仓库已归档（read-only）。**
+> **This repository is archived (read-only).**
+>
+> 1.0 起由 **Summerwave** 承接：<https://github.com/SummerwaveOrg/Summerwave>
+>
+> **对应仓 / Successor：<https://github.com/SummerwaveOrg/Bottle>**
+> 1.0 起依赖与软件包同仓（同一个命名空间、同一个发版节奏），不再单独一处。
+>
+> 归档不影响历史内容：代码、raw 文件、Release 资产与 Pages 站点仍可访问。
+> Archiving keeps everything readable: code, raw files, release assets and the Pages site.
+
+
 # MacWaveOrg/Deps
 
 Summerwave（以及 4.x 的 MacWave）的**依赖产物存放处**。与 `MacWaveOrg/Bottle` 同源同理由，
